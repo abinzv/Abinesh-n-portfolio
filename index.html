@@ -14,17 +14,24 @@
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
-        /* Internship section */
+        /* =====================================
+           INTERNSHIP SECTION
+           ===================================== */
+
         .experience-card {
             max-width: 950px;
             margin: 0 auto;
             padding: 28px;
-            background: #fff;
+            background: #ffffff;
             border: 1px solid #e5e7eb;
             border-radius: 16px;
             box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
             text-align: left;
+            color: #334155;
+            opacity: 1;
         }
+
+        /* Internship heading */
 
         .experience-heading {
             display: flex;
@@ -36,21 +43,33 @@
 
         .experience-heading h3 {
             margin: 0 0 8px;
+            color: #17365D !important;
+            opacity: 1 !important;
         }
 
         .experience-heading h4 {
             margin: 0 0 8px;
+            color: #17365D !important;
+            opacity: 1 !important;
         }
+
+        /* Internship dates */
 
         .experience-date {
-            color: #64748b;
+            color: #475569 !important;
             margin: 8px 0 18px;
+            opacity: 1 !important;
         }
 
+        /* Internship description */
+
         .experience-description {
-            color: #64748b;
+            color: #475569 !important;
             line-height: 1.8;
+            opacity: 1 !important;
         }
+
+        /* Internship status */
 
         .experience-status {
             display: inline-block;
@@ -59,16 +78,33 @@
             font-size: 0.85rem;
             font-weight: 600;
             white-space: nowrap;
+            opacity: 1 !important;
         }
+
+        /* Responsibilities heading */
+
+        .experience-card > h4 {
+            color: #17365D !important;
+            margin: 20px 0 12px;
+            opacity: 1 !important;
+        }
+
+        /* Responsibilities list */
 
         .experience-list {
             padding-left: 22px;
             line-height: 1.8;
+            color: #475569 !important;
+            opacity: 1 !important;
         }
 
         .experience-list li {
             margin-bottom: 8px;
+            color: #475569 !important;
+            opacity: 1 !important;
         }
+
+        /* Supporting documents */
 
         .experience-documents {
             display: grid;
@@ -85,27 +121,36 @@
             border: 1px solid #e2e8f0;
             border-radius: 12px;
             background: #f8fafc;
+            color: #334155;
+            opacity: 1 !important;
         }
 
         .experience-document h4 {
             margin: 0 0 5px;
+            color: #17365D !important;
+            opacity: 1 !important;
         }
 
         .experience-document p {
             margin: 0 0 9px;
-            color: #64748b;
+            color: #475569 !important;
             font-size: 0.9rem;
+            opacity: 1 !important;
         }
 
         .experience-document a {
-            color: #0f766e;
+            color: #0f766e !important;
             font-weight: 600;
             text-decoration: none;
+            opacity: 1 !important;
         }
 
         .experience-document a:hover {
             text-decoration: underline;
+            color: #115e59 !important;
         }
+
+        /* Document icons */
 
         .document-icon {
             display: grid;
@@ -124,6 +169,8 @@
             color: #b45309;
         }
 
+        /* Mobile responsive */
+
         @media (max-width: 600px) {
             .experience-card {
                 padding: 20px;
@@ -133,6 +180,22 @@
                 grid-template-columns: 1fr;
             }
         }
+
+        /* =====================================
+           INTERNSHIP TEXT VISIBILITY FIX
+           ===================================== */
+
+        .experience-card h3,
+        .experience-card h4,
+        .experience-card strong {
+            opacity: 1 !important;
+        }
+
+        .experience-card p,
+        .experience-card li {
+            opacity: 1 !important;
+        }
+
     </style>
 </head>
 
@@ -303,7 +366,7 @@
     </section>
 
 
-    <!-- SINGLE FTFL INTERNSHIP SECTION -->
+    <!-- INTERNSHIP EXPERIENCE -->
     <section id="experience" class="section">
 
         <h2 class="section-title">Internship Experience</h2>
@@ -333,13 +396,11 @@
             </div>
 
             <div class="experience-description">
-
                 <p>
                     Software Testing Intern at FTFL Technology Pvt. Ltd.,
                     focused on manual testing of web and mobile applications,
                     test case preparation, test execution, and defect reporting.
                 </p>
-
             </div>
 
             <h4>Key Responsibilities</h4>
