@@ -216,3 +216,42 @@ footer { text-align: center; padding: 2rem; color: var(--text-muted); border-top
     .experience-documents { flex-direction: column; }
     .experience-documents .btn-small { text-align: center; }
 }
+
+
+/* Internship section - clear and readable text */
+#experience .experience-card {
+    background: #ffffff !important;
+    color: #17365D !important;
+    opacity: 1 !important;
+}
+
+#experience .experience-topline h3 {
+    color: #17365D !important;
+    opacity: 1 !important;
+}
+
+#experience .experience-eyebrow,
+#experience .experience-card h4 {
+    color: #17365D !important;
+    opacity: 1 !important;
+}
+
+#experience .experience-dates,
+#experience .experience-summary,
+#experience .experience-list,
+#experience .experience-list li {
+    color: #475569 !important;
+    opacity: 1 !important;
+}
+
+#experience .experience-documents a,
+#experience .experience-documents .btn-small {
+    color: #17365D !important;
+    opacity: 1 !important;
+}
+
+#experience .experience-status {
+    color: #047857 !important;
+    opacity: 1 !important;
+}
+
